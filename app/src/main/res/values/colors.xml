@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Backgrounds (lighter navy, not near-black) ── -->
+    <color name="bg_primary">#0D1520</color>        <!-- deep navy -->
+    <color name="bg_surface">#111D2E</color>         <!-- nav / surface -->
+    <color name="bg_card">#182336</color>            <!-- card — visibly lighter than bg -->
+    <color name="bg_card_elevated">#1E2C42</color>   <!-- elevated card -->
+    <color name="bg_card_border">#243650</color>     <!-- card border accent -->
+
+    <!-- ── Status / Alert Colors ── -->
+    <color name="accent_safe">#00E676</color>        <!-- Material Green A400 -->
+    <color name="accent_safe_dim">#003D1A</color>
+    <color name="accent_suspicious">#FFD600</color>  <!-- Amber -->
+    <color name="accent_suspicious_dim">#3D3000</color>
+    <color name="accent_dangerous">#FF6D00</color>   <!-- Deep Orange -->
+    <color name="accent_dangerous_dim">#3D2000</color>
+    <color name="accent_critical">#FF1744</color>    <!-- Red A400 -->
+    <color name="accent_critical_dim">#3D0012</color>
+
+    <!-- ── Feature / Tab Colors ── -->
+    <color name="accent_blue">#5C9EFF</color>        <!-- brighter pipeline blue -->
+    <color name="accent_blue_dim">#0D2040</color>
+    <color name="accent_purple">#D580FF</color>      <!-- lighter honeypot purple -->
+    <color name="accent_purple_dim">#2A0040</color>
+    <color name="accent_cyan">#00E5FF</color>        <!-- process cyan -->
+    <color name="accent_cyan_dim">#003040</color>
+    <color name="accent_gold">#FFD740</color>        <!-- score gold -->
+    <color name="accent_sky">#29B6F6</color>         <!-- RUNNING thread state -->
+
+    <!-- ── Text ── -->
+    <color name="text_primary">#EAF0FA</color>       <!-- near-white, blue tint -->
+    <color name="text_secondary">#7E9AB8</color>     <!-- muted blue-grey -->
+    <color name="text_label">#3D5570</color>         <!-- dim label -->
+    <color name="text_on_accent">#0D1520</color>     <!-- dark text on bright bg -->
+
+    <!-- ── Utility ── -->
+    <color name="divider">#1C2E46</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- ── OS Concept Chips ── -->
+    <color name="os_chip_text">#64B5F6</color>       <!-- light steel blue -->
+    <color name="os_chip_bg">#0E1E36</color>
+    <color name="os_chip_border">#1A3560</color>
+</resources>

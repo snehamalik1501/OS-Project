@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_monitor"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Monitor" />
+    <item
+        android:id="@+id/nav_honeypot"
+        android:icon="@android:drawable/btn_star"
+        android:title="Honeypot" />
+    <item
+        android:id="@+id/nav_analysis"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Analysis" />
+    <item
+        android:id="@+id/nav_response"
+        android:icon="@android:drawable/ic_dialog_alert"
+        android:title="Response" />
+</menu>

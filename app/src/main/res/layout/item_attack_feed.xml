@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="3dp"
+    android:paddingHorizontal="4dp">
+
+    <View
+        android:layout_width="2dp"
+        android:layout_height="match_parent"
+        android:background="#00E676"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/tvAttackEntry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#00E676"
+        android:textSize="11sp"
+        android:typeface="monospace"
+        android:background="#0A1825"/>
+</LinearLayout>

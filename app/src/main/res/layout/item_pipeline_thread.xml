@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp"
+    android:paddingHorizontal="4dp">
+
+    <!-- Circular status dot -->
+    <View
+        android:id="@+id/vThreadStatusDot"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginEnd="14dp"
+        android:background="#3A4E63"/>
+
+    <!-- Thread name + role -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvThreadName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thread Name"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvThreadRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OS Role"
+            android:textColor="@color/os_chip_text"
+            android:textSize="11sp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <!-- State + Stats (right side) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end"
+        android:layout_gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvThreadState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="IDLE"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvThreadStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 events"
+            android:textColor="@color/text_label"
+            android:textSize="10sp"
+            android:layout_marginTop="1dp"/>
+    </LinearLayout>
+</LinearLayout>

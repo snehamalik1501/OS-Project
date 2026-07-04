@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">RansomwareDetector</string>
+    <string name="honey_breached_title">🚨 HONEYFILE BREACH DETECTED</string>
+    <string name="honey_breached_msg">A decoy file was accessed. Ransomware confirmed with high confidence.</string>
+    <string name="critical_threat_title">🔴 CRITICAL THREAT — PROCESS TERMINATED</string>
+    <string name="tab_dashboard">Home</string>
+    <string name="tab_monitor">Monitor</string>
+    <string name="tab_honeypot">Honeypot</string>
+    <string name="tab_analysis">Analysis</string>
+    <string name="tab_response">Response</string>
+    <string name="pipeline_idle">Threads Idle</string>
+    <string name="pipeline_active">Pipeline Active</string>
+    <string name="threat_none">No Threats Detected</string>
+    <string name="btn_start_monitoring">START MONITORING</string>
+    <string name="btn_stop_monitoring">STOP MONITORING</string>
+    <string name="rollback_in_progress">Rollback In Progress...</string>
+    <string name="rollback_complete">Rollback Complete — %1$d files restored</string>
+</resources>
